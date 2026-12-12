@@ -1,0 +1,565 @@
+Original output excerpts for comparison only. Commands omitted. Some original runs stopped early.
+Run the revised do-file to create a fresh Stata 18 log in log/.
+--------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  log/day1_all_commands.log
+  log type:  text
+ opened on:   4 Dec 2026, 15:06:31
+
+    Variable |        Obs        Mean    Std. Dev.       Min        Max
+-------------+---------------------------------------------------------
+        read |        200       52.23    10.25294         28         76
+       write |        200      52.775    9.478586         31         67
+        math |        200      52.645    9.368448         33         75
+
+    Variable |        Obs        Mean    Std. Dev.       Min        Max
+-------------+---------------------------------------------------------
+        read |        105     56.1619    9.588779         34         76
+
+    prgtype |      Freq.     Percent        Cum.
+------------+-----------------------------------
+   academic |        105       52.50       52.50
+    general |         45       22.50       75.00
+     vocati |         50       25.00      100.00
+------------+-----------------------------------
+      Total |        200      100.00
+
+    Variable |        Obs        Mean    Std. Dev.       Min        Max
+-------------+---------------------------------------------------------
+        read |        200       52.23    10.25294         28         76
+
+    Variable |        Obs        Mean    Std. Dev.       Min        Max
+-------------+---------------------------------------------------------
+        read |        200       52.23    10.25294         28         76
+       write |        200      52.775    9.478586         31         67
+        math |        200      52.645    9.368448         33         75
+
+Contains data from raw/intro_hs0.dta
+  obs:           200                          
+ vars:            11                          20 Jun 2002 12:42
+ size:         9,600                          
+--------------------------------------------------------------------------------------------------
+              storage   display    value
+variable name   type    format     label      variable label
+--------------------------------------------------------------------------------------------------
+gender          float   %9.0g      fl         
+id              float   %9.0g                 
+race            float   %12.0g     rl         
+ses             float   %9.0g      sl         
+schtyp          float   %9.0g      scl        
+prgtype         str8    %9s                   
+read            float   %9.0g                 reading score
+write           float   %9.0g                 writing score
+math            float   %9.0g                 math score
+science         float   %9.0g                 science score
+socst           float   %9.0g                 social studies score
+--------------------------------------------------------------------------------------------------
+Sorted by:
+
+    Variable |        Obs        Mean    Std. Dev.       Min        Max
+-------------+---------------------------------------------------------
+        read |        200       52.23    10.25294         28         76
+       write |        200      52.775    9.478586         31         67
+        math |        200      52.645    9.368448         33         75
+
+(11 vars, 200 obs)
+
+Contains data
+  obs:           200                          
+ vars:            11                          
+ size:         3,800                          
+--------------------------------------------------------------------------------------------------
+              storage   display    value
+variable name   type    format     label      variable label
+--------------------------------------------------------------------------------------------------
+gender          byte    %8.0g                 
+id              int     %8.0g                 
+race            byte    %8.0g                 
+ses             byte    %8.0g                 
+schtyp          byte    %8.0g                 
+prgtype         str8    %9s                   
+read            byte    %8.0g                 
+write           byte    %8.0g                 
+math            byte    %8.0g                 
+science         byte    %8.0g                 
+socst           byte    %8.0g                 
+--------------------------------------------------------------------------------------------------
+Sorted by: 
+     Note: Dataset has changed since last saved.
+
+(13 vars, 246 obs)
+
+  9
+
+(13 vars, 246 obs)
+
+  1,203
+
+file clean/intro_hs0.dta saved
+
+file output/intro_hs0.csv saved
+
+file output/intro_hs0.xlsx saved
+
+  200
+
+Contains data from raw/intro_hs0.dta
+  obs:           200                          
+ vars:            11                          20 Jun 2002 12:42
+ size:         9,600                          
+--------------------------------------------------------------------------------------------------
+              storage   display    value
+variable name   type    format     label      variable label
+--------------------------------------------------------------------------------------------------
+gender          float   %9.0g      fl         
+id              float   %9.0g                 
+race            float   %12.0g     rl         
+ses             float   %9.0g      sl         
+schtyp          float   %9.0g      scl        
+prgtype         str8    %9s                   
+read            float   %9.0g                 reading score
+write           float   %9.0g                 writing score
+math            float   %9.0g                 math score
+science         float   %9.0g                 science score
+socst           float   %9.0g                 social studies score
+--------------------------------------------------------------------------------------------------
+Sorted by:
+
+--------------------------------------------------------------------------------------------------
+prgtype                                                                                (unlabeled)
+--------------------------------------------------------------------------------------------------
+
+                  type:  string (str8)
+
+         unique values:  3                        missing "":  0/200
+
+            tabulation:  Freq.  Value
+                           105  "academic"
+                            45  "general"
+                            50  "vocati"
+
+Variable   Obs Unique      Mean  Min  Max  Label
+--------------------------------------------------------------------------------------------------
+gender     200      2      .545    0    1  
+id         200    200     100.5    1  200  
+race       200      5      3.44    1    5  
+ses        200      3     2.055    1    3  
+schtyp     200      2      1.16    1    2  
+prgtype    200      3         .    .    .  
+read       200     30     52.23   28   76  reading score
+write      200     29    52.775   31   67  writing score
+math       200     40    52.645   33   75  math score
+science    195     33  51.66154   26   74  science score
+socst      200     22    52.405   26   71  social studies score
+--------------------------------------------------------------------------------------------------
+
+    Variable |        Obs        Mean    Std. Dev.       Min        Max
+-------------+---------------------------------------------------------
+      gender |        200        .545    .4992205          0          1
+          id |        200       100.5    57.87918          1        200
+        race |        200        3.44    1.049719          1          5
+         ses |        200       2.055    .7242914          1          3
+      schtyp |        200        1.16     .367526          1          2
+-------------+---------------------------------------------------------
+     prgtype |          0
+        read |        200       52.23    10.25294         28         76
+       write |        200      52.775    9.478586         31         67
+        math |        200      52.645    9.368448         33         75
+     science |        195    51.66154    9.866026         26         74
+-------------+---------------------------------------------------------
+       socst |        200      52.405    10.73579         26         71
+
+                        reading score
+-------------------------------------------------------------
+      Percentiles      Smallest
+ 1%         32.5             28
+ 5%           36             31
+10%           39             34       Obs                 200
+25%           44             34       Sum of Wgt.         200
+
+50%           50                      Mean              52.23
+                        Largest       Std. Dev.      10.25294
+75%           60             73
+90%           67             73       Variance       105.1227
+95%           68             76       Skewness       .1948373
+99%         74.5             76       Kurtosis       2.363052
+
+     +---------------------+
+     |  id   gender   read |
+     |---------------------|
+  1. |  70        0     57 |
+  2. | 121        1     68 |
+  3. |  86        0     44 |
+  4. | 141        0     63 |
+  5. | 172        0     47 |
+     +---------------------+
+
+  200
+
+  105
+
+  5
+
+              storage   display    value
+variable name   type    format     label      variable label
+--------------------------------------------------------------------------------------------------
+prgtype         str8    %9s
+
+(Teacher roster 2025 (training data, fictitious))
+
+  4,317
+
+(13 vars, 246 obs)
+
+  246
+
+              storage   display    value
+variable name   type    format     label      variable label
+--------------------------------------------------------------------------------------------------
+eiin            str6    %9s
+
+  0
+
+--------------------------------------------------------------------------------------------------
+eiin                                                                                   (unlabeled)
+--------------------------------------------------------------------------------------------------
+
+                  type:  string (str6)
+
+         unique values:  240                      missing "":  0/246
+
+              examples:  "107996"
+                         "117631"
+                         "127670"
+                         "133184"
+
+Contains data from raw/intro_hs0.dta
+  obs:           200                          hs0 student data - labelled
+ vars:            11                          20 Jun 2002 12:42
+ size:         9,600                          
+--------------------------------------------------------------------------------------------------
+              storage   display    value
+variable name   type    format     label      variable label
+--------------------------------------------------------------------------------------------------
+id              float   %9.0g                 
+female          float   %9.0g      fl         Female (1 = yes, 0 = no)
+race            float   %12.0g     rl         
+ses             float   %9.0g      sl         
+schtyp          float   %9.0g      scl        Type of school
+prgtype         str8    %9s                   
+read            float   %9.0g                 reading score
+write           float   %9.0g                 writing score
+math            float   %9.0g                 math score
+science         float   %9.0g                 science score
+socst           float   %9.0g                 social studies score
+--------------------------------------------------------------------------------------------------
+Sorted by: 
+     Note: Dataset has changed since last saved.
+
+file clean/hs0_labelled.dta saved
+
+(13 vars, 246 obs)
+
+file clean/institution_2025_imported.dta saved
+
+(13 vars, 246 obs)
+
+Electricity |
+ connection |      Freq.     Percent        Cum.
+------------+-----------------------------------
+         No |         18        7.32        7.32
+        Yes |        222       90.24       97.56
+         99 |          6        2.44      100.00
+------------+-----------------------------------
+      Total |        246      100.00
+
+yesno:
+           0 No
+           1 Yes
+
+rl:
+           1 hispanic
+           2 asian
+           3 african-amer
+           4 white
+
+        race |      Freq.     Percent        Cum.
+-------------+-----------------------------------
+    hispanic |         24       12.00       12.00
+       asian |         11        5.50       17.50
+african-amer |         20       10.00       27.50
+       white |        143       71.50       99.00
+           5 |          2        1.00      100.00
+-------------+-----------------------------------
+       Total |        200      100.00
+
+(13 vars, 246 obs)
+
+--------------------------------------------------------------------------------------------------
+-> district = Cumilla
+  78
+--------------------------------------------------------------------------------------------------
+-> district = Gazipur
+  83
+--------------------------------------------------------------------------------------------------
+-> district = Mymensingh
+  85
+
+--------------------------------------------------------------------------------------------------
+-> district = Cumilla
+
+    Variable |        Obs        Mean    Std. Dev.       Min        Max
+-------------+---------------------------------------------------------
+total_stud~s |         76    699.8289    312.2889         -9       1737
+
+--------------------------------------------------------------------------------------------------
+-> district = Gazipur
+
+    Variable |        Obs        Mean    Std. Dev.       Min        Max
+-------------+---------------------------------------------------------
+total_stud~s |         83    671.8072    366.0663         -9       1682
+
+--------------------------------------------------------------------------------------------------
+-> district = Mymensingh
+
+    Variable |        Obs        Mean    Std. Dev.       Min        Max
+-------------+---------------------------------------------------------
+total_stud~s |         84    1011.845    2723.869        129      25480
+
+(53 observations deleted)
+
+  193
+
+  246
+
+                                                               Obs<.
+                                                +------------------------------
+               |                                | Unique
+      Variable |     Obs=.     Obs>.     Obs<.  | values        Min         Max
+  -------------+--------------------------------+------------------------------
+  total_stud~s |         3                 243  |    211         -9       25480
+  -----------------------------------------------------------------------------
+
+  3
+
+  3
+
+  5
+
+Duplicates in terms of eiin
+
+--------------------------------------
+   copies | observations       surplus
+----------+---------------------------
+        1 |          234             0
+        2 |           12             6
+--------------------------------------
+
+Duplicates in terms of all variables
+
+--------------------------------------
+   copies | observations       surplus
+----------+---------------------------
+        1 |          238             0
+        2 |            8             4
+--------------------------------------
+
+Duplicates in terms of eiin
+
+     +------------------------------------------------------------+
+     |   eiin                                inst_name   total~ts |
+     |------------------------------------------------------------|
+ 59. | 071214            Muradnagar Girls' High School        707 |
+ 60. | 071214            Muradnagar Girls' High School        707 |
+     |------------------------------------------------------------|
+ 67. | 116242    MURADNAGAR NIMNOMADHYOMIK HIGH SCHOOL        545 |
+ 68. | 116242    Muradnagar Nimnomadhyomik High School        508 |
+     |------------------------------------------------------------|
+ 76. | 137717      Muradnagar Union School and College        948 |
+ 77. | 137717      Muradnagar Union School and College        948 |
+     |------------------------------------------------------------|
+104. | 121367     KALIAKAIR SHAHEED SMRITI HIGH SCHOOL        761 |
+105. | 121367     Kaliakair Shaheed Smriti High School        724 |
+     |------------------------------------------------------------|
+181. | 133658       Bhaluka Nimnomadhyomik High School       1120 |
+182. | 133658       Bhaluka Nimnomadhyomik High School       1120 |
+     |------------------------------------------------------------|
+213. | 117598   Muktagachha Nimnomadhyomik High School        775 |
+214. | 117598   Muktagachha Nimnomadhyomik High School        775 |
+     +------------------------------------------------------------+
+
+--------------------------------------------------------------------------------------------------
+year_established                                                                       (unlabeled)
+--------------------------------------------------------------------------------------------------
+
+                  type:  numeric (int)
+
+                 range:  [0,9999]                     units:  1
+         unique values:  91                       missing .:  0/246
+
+                  mean:   2046.83
+              std. dev:   903.284
+
+           percentiles:        10%       25%       50%       75%       90%
+                              1928      1938    1963.5      1987      2008
+
+--------------------------------------------------------------------------------------------------
+electricity                                                                            (unlabeled)
+--------------------------------------------------------------------------------------------------
+
+                  type:  numeric (byte)
+
+                 range:  [0,99]                       units:  1
+         unique values:  3                        missing .:  0/246
+
+            tabulation:  Freq.  Value
+                            18  0
+                           222  1
+                             6  99
+
+   school_type |      Freq.     Percent        Cum.
+---------------+-----------------------------------
+          GOVT |          2        0.81        0.81
+    Government |         33       13.41       14.23
+          Govt |          1        0.41       14.63
+         Govt. |          3        1.22       15.85
+       NONGOVT |          5        2.03       17.89
+      Non Govt |          5        2.03       19.92
+Non-Government |        181       73.58       93.50
+      Non-Govt |          3        1.22       94.72
+       Private |          5        2.03       96.75
+    government |          1        0.41       97.15
+non-government |          7        2.85      100.00
+---------------+-----------------------------------
+         Total |        246      100.00
+
+       area |      Freq.     Percent        Cum.
+------------+-----------------------------------
+          R |          5        2.03        2.03
+      Rural |        174       70.73       72.76
+          U |          4        1.63       74.39
+      Urban |         56       22.76       97.15
+      rural |          7        2.85      100.00
+------------+-----------------------------------
+      Total |        246      100.00
+
+                       total_students
+-------------------------------------------------------------
+      Percentiles      Smallest
+ 1%           -9             -9
+ 5%          222             -9
+10%          295             -9       Obs                 243
+25%          473            129       Sum of Wgt.         243
+
+50%          685                      Mean           798.1152
+                        Largest       Std. Dev.      1626.249
+75%          865           1695
+90%         1120           1737       Variance        2644685
+95%         1423           1842       Skewness       14.47491
+99%         1737          25480       Kurtosis       220.1681
+
+     +-----------------------------------------------+
+     |   eiin                   inst_name   total~ts |
+     |-----------------------------------------------|
+243. | 133542   Trishal Model High School      25480 |
+     +-----------------------------------------------+
+
+year_establ |
+      ished |      Freq.     Percent        Cum.
+------------+-----------------------------------
+          0 |          2       33.33       33.33
+       2031 |          1       16.67       50.00
+       9999 |          3       50.00      100.00
+------------+-----------------------------------
+      Total |          6      100.00
+
+variable eiin does not uniquely identify the observations
+
+(13 vars, 246 obs)
+
+(5 real changes made)
+
+total_teachers has all characters numeric; replaced as byte
+(5 missing values generated)
+
+(3 missing values generated)
+
+(3 real changes made, 3 to missing)
+
+(6 real changes made, 6 to missing)
+
+(3 real changes made, 3 to missing)
+
+  4
+
+  1
+
+Duplicates in terms of all variables
+
+(4 observations deleted)
+
+(3 real changes made, 3 to missing)
+
+year_established:
+  1.  0 and future years set to .c. Original in year_est_raw.
+
+total_students:
+  1.  -9 changed to .a (no response).
+
+(5 missing values generated)
+
+Duplicates in terms of eiin
+
+file output/issue_list.xlsx saved
+
+  variable flag_female was float now byte
+  variable flag_big was float now byte
+  variable flag_dup was float now byte
+  (2,178 bytes saved)
+
+file clean/institution_2025_stage1.dta saved
+
+Duplicates in terms of all variables
+
+(3 observations deleted)
+
+(8 real changes made, 8 to missing)
+
+(5 real changes made, 5 to missing)
+
+(13 missing values generated)
+
+  10
+
+file clean/enrolment_2025_stage1.dta saved
+
+(Teacher roster 2025 (training data, fictitious))
+
+   Sex (raw |
+      text) |      Freq.     Percent        Cum.
+------------+-----------------------------------
+          F |          5        0.12        0.12
+     Female |      1,286       29.79       29.91
+          M |         16        0.37       30.28
+       MALE |         16        0.37       30.65
+       Male |      2,971       68.82       99.47
+     female |         10        0.23       99.70
+       male |         13        0.30      100.00
+------------+-----------------------------------
+      Total |      4,317      100.00
+
+(5 real changes made, 5 to missing)
+
+(6 real changes made, 6 to missing)
+
+(12 real changes made, 12 to missing)
+
+(15 real changes made, 15 to missing)
+
+file clean/teacher_2025_stage1.dta saved
+
+      name:  <unnamed>
+       log:  log/day1_all_commands.log
+  log type:  text
+ closed on:   4 Dec 2026, 15:06:33
+--------------------------------------------------------------------------------------------------

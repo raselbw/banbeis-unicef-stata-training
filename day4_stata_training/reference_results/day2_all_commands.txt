@@ -1,0 +1,224 @@
+Original output excerpts for comparison only. Commands omitted. Some original runs stopped early.
+Run the revised do-file to create a fresh Stata 18 log in log/.
+--------------------------------------------------------------------------------------------------
+      name:  <unnamed>
+       log:  log/day2_all_commands.log
+  log type:  text
+ opened on:   6 Dec 2026, 09:59:45
+
+end of do-file
+
+(Institution file 2025 - stage 1 cleaned (Day 1))
+
+              storage   display    value
+variable name   type    format     label      variable label
+--------------------------------------------------------------------------------------------------
+eiin            str6    %9s                   EIIN (6-character code)
+school_type     str14   %14s                  
+total_students  int     %8.0g               *
+
+end of do-file
+
+(13 vars, 236 obs)
+
+              storage   display    value
+variable name   type    format     label      variable label
+--------------------------------------------------------------------------------------------------
+eiin            str6    %9s                   
+school_type     str14   %14s                  
+total_students  int     %8.0g
+
+end of do-file
+
+   school_type |      Freq.     Percent        Cum.
+---------------+-----------------------------------
+    Government |         39       16.53       16.53
+Non-Government |        197       83.47      100.00
+---------------+-----------------------------------
+         Total |        236      100.00
+
+end of do-file
+
+(Institution file 2025 - stage 1 cleaned (Day 1))
+
+end of do-file
+
+file clean/inst_2025_y.dta saved
+
+end of do-file
+
+(13 vars, 236 obs)
+
+end of do-file
+
+end of do-file
+
+(Institution file 2025 - stage 1 cleaned (Day 1))
+
+              storage   display    value
+variable name   type    format     label      variable label
+--------------------------------------------------------------------------------------------------
+eiin            str6    %9s                   EIIN (6-character code)
+school_type     str14   %14s                  
+total_students  int     %8.0g               *
+
+(13 vars, 236 obs)
+
+              storage   display    value
+variable name   type    format     label      variable label
+--------------------------------------------------------------------------------------------------
+eiin            str6    %9s                   
+school_type     str14   %14s                  
+total_students  int     %8.0g
+
+   school_type |      Freq.     Percent        Cum.
+---------------+-----------------------------------
+    Government |         39       16.53       16.53
+Non-Government |        197       83.47      100.00
+---------------+-----------------------------------
+         Total |        236      100.00
+
+(Institution file 2025 - stage 1 cleaned (Day 1))
+
+file clean/inst_2025_y.dta saved
+
+(13 vars, 236 obs)
+
+end of do-file
+
+  476
+
+end of do-file
+
+       year |      Freq.     Percent        Cum.
+------------+-----------------------------------
+       2024 |        236       49.58       49.58
+       2025 |        240       50.42      100.00
+------------+-----------------------------------
+      Total |        476      100.00
+
+end of do-file
+
+end of do-file
+
+file clean/institution_panel.dta saved
+
+end of do-file
+
+end of do-file
+
+    n_years |      Freq.     Percent        Cum.
+------------+-----------------------------------
+          1 |          4        0.84        0.84
+          2 |        472       99.16      100.00
+------------+-----------------------------------
+      Total |        476      100.00
+
+end of do-file
+
+     +------------------------------------------------------+
+     |   eiin                              inst_name   year |
+     |------------------------------------------------------|
+  7. | 062571         Muradnagar Central High School   2025 |
+ 60. | 105154            Kaliakair Pilot High School   2025 |
+221. | 120937              Sreepur Union High School   2025 |
+222. | 121367   Kaliakair Shaheed Smriti High School   2025 |
+     +------------------------------------------------------+
+
+end of do-file
+
+variable n_years already defined
+r(110);
+
+end of do-file
+
+r(110);
+
+variable n_years already defined
+r(110);
+
+end of do-file
+
+r(110);
+
+(note: j = 6 7 8 9 10)
+
+Data                               long   ->   wide
+-----------------------------------------------------------------------------
+Number of obs.                     1200   ->     240
+Number of variables                   3   ->       6
+j variable (5 values)             grade   ->   (dropped)
+xij variables:
+                                  total   ->   total6 total7 ... total10
+-----------------------------------------------------------------------------
+
+end of do-file
+
+  240
+
+Contains data
+  obs:           240                          
+ vars:             6                          
+ size:         3,840                          
+--------------------------------------------------------------------------------------------------
+              storage   display    value
+variable name   type    format     label      variable label
+--------------------------------------------------------------------------------------------------
+eiin            str6    %9s                   eiin
+total6          int     %10.0g                6 total
+total7          int     %10.0g                7 total
+total8          int     %10.0g                8 total
+total9          int     %10.0g                9 total
+total10         int     %10.0g                10 total
+--------------------------------------------------------------------------------------------------
+Sorted by: eiin
+
+end of do-file
+
+end of do-file
+
+end of do-file
+
+(note: j = 6 7 8 9 10)
+
+Data                               long   ->   wide
+-----------------------------------------------------------------------------
+Number of obs.                     1200   ->     240
+Number of variables                   3   ->       6
+j variable (5 values)             grade   ->   (dropped)
+xij variables:
+                                  total   ->   total6 total7 ... total10
+-----------------------------------------------------------------------------
+
+end of do-file
+
+  240
+
+Contains data
+  obs:           240                          
+ vars:             6                          
+ size:         3,840                          
+--------------------------------------------------------------------------------------------------
+              storage   display    value
+variable name   type    format     label      variable label
+--------------------------------------------------------------------------------------------------
+eiin            str6    %9s                   eiin
+total6          int     %10.0g                6 total
+total7          int     %10.0g                7 total
+total8          int     %10.0g                8 total
+total9          int     %10.0g                9 total
+total10         int     %10.0g                10 total
+--------------------------------------------------------------------------------------------------
+Sorted by: eiin
+
+end of do-file
+
+end of do-file
+
+    variable |       sum
+-------------+----------
+school_total |    166614
+------------------------
+
+end of do-file
+
